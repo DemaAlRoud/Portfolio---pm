@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: rgba(8, 29, 50, 0.85);
+
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  background: rgba(8, 29, 50, 0.85);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: rgba(15, 38, 61, 0.85);
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  background: rgba(255, 255, 255, 0.88);
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+footer {
+position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  text-align: center;
+  padding: 15px;
+  background: rgba(15, 38, 61, 0.85);
+  color: #fff;
+}
+
+/* Smooth entrance animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile-card, .meta-card {
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+.meta-card {
+  animation-delay: 0.3s;
+}
+
+/* Subtle hover effect */
+.hero-left:hover {
+  transform: translateY(-6px);
+  transition: 0.3s ease;
+}
+
+.citation {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* ===== Hero Home Layout ===== */
+
+.home-hero {
+  position: relative;
+  min-height: 70vh;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.hero-left {
+  max-width: 55%;
+  padding: 60px;
+  background: rgba(44, 62, 80, 0);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-sub {
+  color: #666;
+  letter-spacing: 1px;
+}
+
+.hero-top {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  text-align: right;
+  background: rgba(44, 62, 80, 0);
+  color: rgba(8, 29, 50, 0.85);
+  padding: 20px 30px;
+  border-radius: 12px;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  background: rgba(44, 62, 80, 0);
+  color: rgba(8, 29, 50, 0.85);
+  padding: 25px 30px;
+  border-radius: 12px;
+}
+
+.hero-bottom .semester {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* Mobile layout */
+@media (max-width: 900px) {
+  .hero-left, .hero-top, .hero-bottom {
+    position: static;
+    margin-bottom: 20px;
+  }
+  .hero-left {
+    max-width: 100%;
+  }
+}
